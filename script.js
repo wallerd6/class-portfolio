@@ -1,4 +1,3 @@
-
 const themeButton = document.querySelector("#theme-toggle");
 const root = document.documentElement;
 
