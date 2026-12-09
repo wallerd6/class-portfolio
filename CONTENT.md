@@ -23,6 +23,7 @@ One of the main areas I worked with was Shopify, where I became familiar with th
 I also worked on the creative side of the brand by using Procreate and iMovie to create and edit digital content. This gave me experience working with both the organizational and creative sides of running an online business.
 
 This experience helped me understand that digital operations involve much more than simply using technology. Different platforms, information, content, and customer interactions all have to work together. It also helped me realize that I enjoy working in the space between technology and business, which is one of the reasons I'm interested in pursuing careers related to business operations and digital technology.
+**AI Disclosure:** AI assistance was used in creating the e-commerce workflow graphic. The project description reflects my own experience.
 
 ### Borealis Tunnelling FAQ Website
 
