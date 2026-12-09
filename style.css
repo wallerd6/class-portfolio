@@ -751,3 +751,7 @@ a:focus-visible {
         animation-iteration-count: 1 !important;
     }
 }
+.linkedin-link {
+    display: inline-block;
+    margin-top: 12px;
+}
