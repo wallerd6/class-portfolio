@@ -7,12 +7,10 @@
     --card-bg: #20241e;
     --muted-text: #b5baad;
     --border-color: #3b4235;
-
     --about-text: #d5d8cf;
     --tag-bg: #2a3024;
     --tag-border: #46513a;
     --link-hover: #ffffff;
-
     --standard-gap: 32px;
     --content-width: 1000px;
     --section-spacing: 52px;
@@ -20,7 +18,7 @@
     --large-radius: 14px;
 }
 
-/* LIGHT MODE COLOR PALETTE */
+/* LIGHT MODE */
 
 :root[data-theme="light"] {
     --primary-bg: #f0f0e8;
@@ -29,7 +27,6 @@
     --card-bg: #ffffff;
     --muted-text: #53594d;
     --border-color: #c5cabb;
-
     --about-text: #3b4235;
     --tag-bg: #e6edda;
     --tag-border: #c5d5ae;
@@ -123,7 +120,7 @@ header > a:hover img {
     box-shadow: 0 0 24px #c4f36b35;
 }
 
-/* DARK/LIGHT MODE TOGGLE BUTTON */
+/* THEME TOGGLE */
 
 #theme-toggle {
     padding: 9px 13px;
@@ -266,41 +263,28 @@ h2::after {
     border-color: transparent;
 }
 
-/*
-AI PROMPT AND DOCUMENTATION — PROJECTS SECTION
-
-Prompt used:
-"Modify only the CSS for the existing portfolio projects
-section. Do not create, edit, or request changes to any HTML
-files. Use the existing #projects section and its two article
-elements. Create a responsive, mobile-first CSS Grid layout
-that displays the project cards in one column on small screens
-and two balanced columns on wider screens. Style the cards
-to match the existing dark background, lime-green accent,
-Manrope typography, and DM Mono labels. Include consistent
-spacing, subtle borders, rounded corners, readable text,
-visible hover and keyboard-focus states, and responsive
-behavior without relying on JavaScript. Do not add fake
-project content or change existing HTML classes or IDs."
-
-AI-generated output:
-The CSS rules in the PROJECTS SECTION below implement the
-requested responsive grid and card styling. The HTML structure
-and content remain unchanged.
-*/
-
-/* PROJECTS SECTION — CSS GRID */
+/* PROJECTS SECTION */
 
 #projects {
+    display: block;
     min-width: 0;
+}
+
+#projects > p {
+    max-width: 760px;
+    margin: 0 0 28px;
+    color: var(--muted-text);
+    font-size: 15px;
 }
 
 #projects > article {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    width: 100%;
     min-width: 0;
-    margin: 0 0 22px;
+    height: auto;
+    margin: 0 0 28px;
     padding: 24px;
     background-color: var(--card-bg);
     border: 1px solid var(--border-color);
@@ -312,14 +296,23 @@ and content remain unchanged.
                 background-color 250ms ease;
 }
 
-#projects > article:last-child {
-    margin-bottom: 0;
-}
-
 #projects > article:hover {
     border-color: var(--accent);
     box-shadow: 0 12px 30px #00000030;
     transform: translateY(-3px);
+}
+
+#projects > article:last-child {
+    margin-bottom: 0;
+}
+
+#projects > .project-case-study {
+    display: block;
+    padding: 28px;
+}
+
+#projects > .project-card {
+    margin-bottom: 0;
 }
 
 #projects article h3 {
@@ -336,25 +329,109 @@ and content remain unchanged.
     line-height: 1.8;
 }
 
-#projects article ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: auto 0 0;
-    padding: 0;
-    list-style: none;
+#projects .project-category {
+    margin-bottom: 10px;
+    color: var(--accent);
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
 }
 
-#projects article li {
-    margin: 0;
-    padding: 5px 9px;
+#projects .project-intro {
+    margin-bottom: 28px;
+}
+
+#projects .project-intro > p:last-child {
+    margin-bottom: 0;
+}
+
+/* CASE STUDY CONTENT */
+
+#projects .case-study-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+}
+
+#projects .case-study-content > div {
+    min-width: 0;
+}
+
+#projects .case-study-content h4 {
+    margin: 0 0 8px;
     color: var(--accent);
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+#projects .case-study-content p {
+    margin: 0 0 12px;
+}
+
+#projects .case-study-content ul {
+    display: block;
+    margin: 0 0 12px;
+    padding-left: 20px;
+    list-style: disc;
+}
+
+#projects .case-study-content li {
+    margin: 0 0 7px;
+    padding: 0;
+    color: var(--about-text);
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* PROCESS FIGURES */
+
+#projects .process-figure {
+    margin: 18px 0 0;
+    padding: 18px;
     background-color: var(--tag-bg);
     border: 1px solid var(--tag-border);
     border-radius: var(--small-radius);
-    font-family: 'DM Mono', monospace;
-    font-size: 11px;
-    line-height: 1.5;
+}
+
+#projects .process-figure ol {
+    margin: 0;
+    padding-left: 22px;
+}
+
+#projects .process-figure li {
+    margin-bottom: 7px;
+}
+
+#projects .process-figure figcaption {
+    margin-top: 12px;
+    color: var(--muted-text);
+    font-size: 12px;
+}
+
+/* PROJECT TOOLS */
+
+#projects .project-tools {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-color);
+}
+
+#projects .project-tools p {
+    margin: 0;
+}
+
+/* HIDE OLD DIVIDER ELEMENTS */
+
+#projects .project-divider {
+    display: none;
 }
 
 /* CONTACT SECTION */
@@ -394,7 +471,7 @@ footer p {
     margin: 0;
 }
 
-/* BREAKPOINT 1 — SMALL TABLETS AND UP
+/* BREAKPOINT 1 — SMALL TABLETS
    Minimum width: 600px */
 
 @media (min-width: 600px) {
@@ -452,6 +529,10 @@ footer p {
         padding: 28px 7%;
         font-size: 12px;
     }
+
+    .skills-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 /* BREAKPOINT 2 — TABLETS AND SMALL LAPTOPS
@@ -476,28 +557,10 @@ footer p {
         line-height: 1.9;
     }
 
-    /*
-    CSS Grid uses two columns for the project cards at this
-    breakpoint. The existing HTML articles become grid items.
-    */
-
-    #projects {
-        display: grid;
+    #projects .case-study-content {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        align-items: stretch;
-        column-gap: 24px;
-        row-gap: 24px;
-    }
-
-    #projects > h2 {
-        grid-column: 1 / -1;
-        margin-bottom: 4px;
-    }
-
-    #projects > article {
-        height: 100%;
-        margin: 0;
-        padding: 26px;
+        column-gap: 32px;
+        row-gap: 26px;
     }
 
     #projects article h3 {
@@ -513,7 +576,7 @@ footer p {
     }
 }
 
-/* BREAKPOINT 3 — DESKTOP AND WIDER SCREENS
+/* BREAKPOINT 3 — DESKTOP
    Minimum width: 1100px */
 
 @media (min-width: 1100px) {
@@ -535,13 +598,8 @@ footer p {
         letter-spacing: -3px;
     }
 
-    #projects {
-        column-gap: var(--standard-gap);
-        row-gap: var(--standard-gap);
-    }
-
-    #projects > article {
-        padding: 32px;
+    #projects > .project-case-study {
+        padding: 36px;
     }
 
     #projects > article:hover {
@@ -551,6 +609,90 @@ footer p {
     #projects article p {
         font-size: 15px;
     }
+
+    .skills-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* SKILLS SECTION */
+
+#skills {
+    min-width: 0;
+}
+
+.skills-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+}
+
+.skills-list article {
+    min-width: 0;
+    padding: 24px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--large-radius);
+    transition: border-color 200ms ease,
+                background-color 250ms ease;
+}
+
+.skills-list article:hover {
+    border-color: var(--accent);
+}
+
+.skills-list h3 {
+    margin: 0 0 16px;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.skills-list ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.skills-list li {
+    padding: 5px 9px;
+    color: var(--accent);
+    background-color: var(--tag-bg);
+    border: 1px solid var(--tag-border);
+    border-radius: var(--small-radius);
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+/* SKIP NAVIGATION */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 16px;
+    z-index: 1000;
+    padding: 12px 18px;
+    color: var(--primary-bg);
+    background-color: var(--accent);
+    border-radius: var(--small-radius);
+    font-weight: 700;
+}
+
+.skip-link:focus {
+    top: 16px;
+    outline: 3px solid var(--primary-text);
+    outline-offset: 3px;
 }
 
 /* REDUCED MOTION ACCESSIBILITY */

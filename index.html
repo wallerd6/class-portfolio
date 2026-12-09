@@ -3,74 +3,518 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Personal portfolio of Dajuan Waller, a Michigan State University Information Science student interested in technology, business, and digital operations.">
-    <link rel="stylesheet" href="style.css">
-    <title>Dajuan Waller</title>
-</head>
-<body>
-    <header>
-        <a href="index.html"><img src="images/Dajuan-floating-head.png" alt="Portrait of Dajuan Waller"></a>
 
-        <nav id="menu" class="wayfinder">
+    <meta name="description" content="Personal portfolio of Dajuan Waller, a Michigan State University Information Science student interested in technology, business, and digital operations.">
+
+    <meta name="theme-color" content="#141713">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Dajuan Waller | Information Science Portfolio</title>
+</head>
+
+<body>
+
+    <!-- Skip navigation for keyboard and screen reader users -->
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <header>
+        <a href="#home" aria-label="Dajuan Waller home">
+            <img
+                src="images/Dajuan-floating-head.png"
+                alt="Portrait of Dajuan Waller"
+                width="58"
+                height="58"
+            >
+        </a>
+
+        <nav id="menu" class="wayfinder" aria-label="Main navigation">
             <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
 
-        <!-- Dark/light mode toggle button -->
-        <button id="theme-toggle" type="button">
+        <button
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle color theme"
+            aria-pressed="false"
+        >
             ☀ Light Mode
         </button>
     </header>
 
-    <main>
-        <section id="home">
-            <h1>Dajuan Waller</h1>
-            <p>Senior Information Science student at Michigan State University.</p>
+    <main id="main-content">
+
+        <!-- HOME -->
+        <section id="home" aria-labelledby="home-heading">
+            <h1 id="home-heading">Dajuan Waller</h1>
+
+            <p>
+                Senior Information Science student at Michigan State University.
+            </p>
         </section>
 
-        <section id="about">
-            <h2>About</h2>
-            <p>I am interested in technology, business, and how people interact with information. I enjoy learning how technology can be used to solve problems, improve processes, and make things easier for people. Since I've been with the <a href="https://mi.msu.edu">Media and Information Department</a> at Michigan State University, my career interests are mainly focused on the business and practical side of technology. I'm interested in areas such as business operations, sales operations, customer success, and digital operations. I like working with technology, but I'm especially interested in how it can be applied to real-world situations and organizations.</p>
+        <!-- ABOUT -->
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About</h2>
 
-            <p>Outside of school, I've gained experience working with digital platforms and tools such as Shopify, Google Sheets, Instagram Insights, Procreate, and iMovie. These experiences have helped me become more comfortable working with digital content, organization, and information.</p>
+            <p>
+                I am interested in technology, business, and how people
+                interact with information. I enjoy learning how technology
+                can be used to solve problems, improve processes, and make
+                things easier for people. Since I've been with the
+                <a href="https://mi.msu.edu" target="_blank"
+                   rel="noopener noreferrer">
+                    Media and Information Department
+                </a>
+                at Michigan State University, my career interests are mainly
+                focused on the business and practical side of technology.
+                I'm interested in areas such as business operations, sales
+                operations, customer success, and digital operations. I like
+                working with technology, but I'm especially interested in
+                how it can be applied to real-world situations and organizations.
+            </p>
+
+            <p>
+                Outside of school, I've gained experience working with
+                digital platforms and tools such as Shopify, Google Sheets,
+                Instagram Insights, Procreate, and iMovie. These experiences
+                have helped me become more comfortable working with digital
+                content, organization, and information.
+            </p>
         </section>
 
-        <section id="projects">
-            <h2>Projects</h2>
+        <!-- SKILLS -->
+        <section id="skills" aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Skills &amp; Tools</h2>
 
-            <article>
+            <div class="skills-list">
+                <article>
+                    <h3>Web &amp; Technology</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>GitHub</li>
+                        <li>Netlify</li>
+                    </ul>
+                </article>
+
+                <article>
+                    <h3>Business &amp; Digital Operations</h3>
+                    <ul>
+                        <li>Shopify</li>
+                        <li>Google Sheets</li>
+                        <li>Instagram Insights</li>
+                        <li>Digital Content</li>
+                        <li>Information Organization</li>
+                    </ul>
+                </article>
+
+                <article>
+                    <h3>Creative Tools</h3>
+                    <ul>
+                        <li>Procreate</li>
+                        <li>iMovie</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
+
+            <p>
+                A selection of projects and experiences involving web
+                development, user experience, and digital operations.
+            </p>
+
+            <!-- PROJECT 1: BOREALIS TUNNELLING FAQ -->
+            <article class="project-case-study">
+                <div class="project-intro">
+                    <p class="project-category">Web Development · Featured Project</p>
+
+                    <h3>Borealis Tunnelling FAQ</h3>
+
+                    <p>
+                        A responsive FAQ website designed to make information
+                        about a tunnelling company easier to find and understand.
+                    </p>
+
+                    <p>
+                        <a
+                            href="https://borealis-tunnelling-faq.netlify.app/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            View Live Project
+                        </a>
+                    </p>
+                </div>
+
+                <div class="case-study-content">
+                    <div>
+                        <h4>Project Overview</h4>
+                        <p>
+                            The goal of this project was to create an organized
+                            FAQ experience where visitors could quickly find
+                            answers to common questions. Rather than presenting
+                            everything as one long page of text, I wanted the
+                            information to be easier to navigate and explore.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4>Approach</h4>
+                        <p>
+                            I used HTML, CSS, JavaScript, and Bootstrap to
+                            build the website. I organized the questions into
+                            topic areas and used expandable accordion sections
+                            so visitors could open the answers they needed
+                            without having to read through every question.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4>Features</h4>
+                        <ul>
+                            <li>Responsive page layout</li>
+                            <li>Expandable FAQ accordion sections</li>
+                            <li>Topic-based question organization</li>
+                            <li>Search and filtering functionality</li>
+                            <li>Clear navigation and readable content</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4>Challenges &amp; Learning</h4>
+                        <p>
+                            One part of the process involved making sure the
+                            Bootstrap accordion worked correctly and that the
+                            page structure remained valid. I also had to check
+                            the HTML and make adjustments during validation.
+                            This helped me better understand how different
+                            front-end components work together.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4>Outcome</h4>
+                        <p>
+                            The finished project is a deployed FAQ website
+                            that combines structured information with
+                            interactive features. It gave me more experience
+                            building and validating a complete web page,
+                            rather than working with individual HTML elements
+                            in isolation.
+                        </p>
+                    </div>
+
+                    <!-- BOREALIS SCREENSHOT -->
+                    <figure class="project-visual" style="margin: 0; width: 100%;">
+                        <a
+                            href="images/borealis-screenshot.png"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            style="display: block; cursor: zoom-in;"
+                        >
+                            <img
+                                src="images/borealis-screenshot.png"
+                                alt="Screenshot of the completed Borealis Tunnelling FAQ website"
+                                loading="lazy"
+                                style="display: block; width: 100%; height: auto; border-radius: 12px;"
+                            >
+                        </a>
+                        <figcaption>
+                            The completed Borealis Tunnelling FAQ website.
+                            Click the image to view it at full size.
+                        </figcaption>
+                    </figure>
+
+                    <div class="project-tools">
+                        <p><strong>Tools:</strong> HTML, CSS, JavaScript, Bootstrap, Netlify</p>
+                    </div>
+                </div>
+            </article>
+
+            <hr class="project-divider">
+
+            <!-- PROJECT 2: DIGITAL OPERATIONS AND E-COMMERCE -->
+            <article class="project-case-study">
+                <div class="project-intro">
+                    <p class="project-category">Digital Operations · Featured Experience</p>
+
+                    <h3>Digital Operations &amp; E-Commerce</h3>
+
+                    <p>
+                        Hands-on experience supporting online storefront
+                        operations, product launches, and digital content
+                        for a small business.
+                    </p>
+                </div>
+
+                <div class="case-study-content">
+                    <div>
+                        <h4>Overview</h4>
+                        <p>
+                            Through my work with Rare Visions, I gained
+                            experience with the day-to-day tasks involved in
+                            managing digital operations. This included
+                            working with an online storefront, organizing
+                            product information, supporting launches, and
+                            helping keep digital content updated.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4>My Responsibilities</h4>
+                        <p>
+                            I worked with Shopify and Google Sheets to help
+                            organize product information and support
+                            storefront updates. I also worked with digital
+                            content and Instagram Insights to better
+                            understand how products and content were
+                            presented online.
+                        </p>
+
+                        <ul>
+                            <li>Supported online storefront updates through Shopify</li>
+                            <li>Helped coordinate product launches</li>
+                            <li>Worked with information from multiple vendors</li>
+                            <li>Organized product and operational information</li>
+                            <li>Supported digital content and online presentation</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4>Process</h4>
+                        <p>
+                            The work involved keeping several pieces of
+                            information organized so that product launches
+                            and storefront updates could move forward.
+                            This required communication, attention to
+                            detail, and keeping product information
+                            consistent across different platforms.
+                        </p>
+
+                        <figure class="process-figure">
+                            <ol>
+                                <li>Gather product and vendor information</li>
+                                <li>Organize details and updates</li>
+                                <li>Prepare products for online presentation</li>
+                                <li>Support storefront and content updates</li>
+                                <li>Review the final online presentation</li>
+                            </ol>
+                            <figcaption>
+                                A simplified overview of the digital
+                                operations workflow.
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div>
+                        <h4>Results &amp; Experience</h4>
+                        <p>
+                            During this experience, I worked with five
+                            vendors and supported five product launches.
+                            One of the launches generated approximately
+                            $10,000 in sales. It gave me a better
+                            understanding of how digital platforms,
+                            product information, and coordination all
+                            contribute to running an online business.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4>What I Learned</h4>
+                        <p>
+                            This experience helped me see the connection
+                            between technology and business operations.
+                            I learned that managing digital platforms
+                            involves more than just updating a website.
+                            It also requires organization, communication,
+                            and making sure information is accurate
+                            and accessible.
+                        </p>
+                    </div>
+
+                    <!-- E-COMMERCE WORKFLOW GRAPHIC -->
+                    <figure class="project-visual" style="margin: 0; width: 100%;">
+                        <a
+                            href="images/ecommerce-workflow.png"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            style="display: block; cursor: zoom-in;"
+                        >
+                            <img
+                                src="images/ecommerce-workflow.png"
+                                alt="Visual diagram of the digital operations and e-commerce workflow"
+                                loading="lazy"
+                                style="display: block; width: 100%; height: auto; border-radius: 12px;"
+                            >
+                        </a>
+                        <figcaption>
+                            Visual overview of the digital operations workflow.
+                            Click the image to view it at full size.
+                        </figcaption>
+                    </figure>
+
+                    <div class="project-tools">
+                        <p><strong>Tools:</strong> Shopify, Google Sheets, Instagram Insights</p>
+                    </div>
+                </div>
+            </article>
+
+            <hr class="project-divider">
+
+            <!-- PROJECT 3: D2L REDESIGN -->
+            <article class="project-case-study">
+                <div class="project-intro">
+                    <p class="project-category">UX Design · Featured Project</p>
+
+                    <h3>D2L Redesign</h3>
+
+                    <p>
+                        A user experience design project focused on
+                        evaluating and improving the experience of
+                        navigating a learning platform.
+                    </p>
+                </div>
+
+                <div class="case-study-content">
+                    <div>
+                        <h4>Project Overview</h4>
+                        <p>
+                            For this project, I explored how the design
+                            and organization of a learning platform affect
+                            the way students find information and complete
+                            tasks. The goal was to use user feedback and
+                            design methods to identify areas where the
+                            experience could be improved.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4>User Research</h4>
+                        <p>
+                            I used user research to better understand
+                            how people interact with the platform.
+                            This included gathering feedback through
+                            interviews and looking for common points
+                            of confusion or difficulty.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4>Design Process</h4>
+                        <p>
+                            I used Figma to develop and organize design
+                            ideas. The process involved considering user
+                            needs, mapping out parts of the experience,
+                            creating interface concepts, and using
+                            feedback to think through possible improvements.
+                        </p>
+
+                        <figure class="process-figure">
+                            <ol>
+                                <li>Understand the existing user experience</li>
+                                <li>Gather and review user feedback</li>
+                                <li>Identify areas for improvement</li>
+                                <li>Develop design concepts in Figma</li>
+                                <li>Review and refine the proposed experience</li>
+                            </ol>
+                            <figcaption>
+                                Overview of the user experience design process.
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div>
+                        <h4>What I Learned</h4>
+                        <p>
+                            This project helped me understand the
+                            importance of considering the user before
+                            making design decisions. A layout might
+                            look organized from a design perspective,
+                            but that does not automatically mean it
+                            works well for the people using it.
+                            Research and feedback helped connect
+                            design decisions to actual user needs.
+                        </p>
+                    </div>
+
+                    <!-- D2L PHONE SCREENSHOT -->
+                    <figure
+                        class="project-visual"
+                        style="margin: 0 auto; width: 100%; max-width: 340px;"
+                    >
+                        <a
+                            href="images/d2l-redesign.png"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            style="display: block; cursor: zoom-in;"
+                        >
+                            <img
+                                src="images/d2l-redesign.png"
+                                alt="Mobile screenshot showing the D2L redesign interface"
+                                loading="lazy"
+                                style="display: block; width: 100%; height: auto; border-radius: 12px;"
+                            >
+                        </a>
+                        <figcaption>
+                            Mobile view of the D2L redesign.
+                            Click the image to view it at full size.
+                        </figcaption>
+                    </figure>
+
+                    <div class="project-tools">
+                        <p><strong>Tools:</strong> Figma, User Research, Wireframing, UX Design</p>
+                    </div>
+                </div>
+            </article>
+
+            <hr class="project-divider">
+
+            <!-- PROJECT 4: HELLO WORLD WEBSITE -->
+            <article class="project-card">
+                <p class="project-category">Web Development</p>
+
                 <h3>Hello World Website</h3>
-                <p>A simple HTML website I built while learning GitHub, Codespaces, and Netlify.</p>
-                <ul>
-                    <li>HTML</li>
-                    <li>GitHub</li>
-                    <li>Codespaces</li>
-                    <li>Netlify</li>
-                </ul>
+
+                <p>
+                    An introductory web development project that helped
+                    me build a foundation in creating and publishing
+                    websites. I practiced structuring content with HTML,
+                    styling pages with CSS, and using GitHub and Netlify
+                    to manage and deploy my work.
+                </p>
+
+                <p><strong>Tools:</strong> HTML, CSS, GitHub, Netlify</p>
             </article>
 
-            <article>
-                <h3>Digital Operations & E-Commerce</h3>
-                <p>Hands-on experience using digital tools to support e-commerce, content, and social media operations for a clothing brand.</p>
-                <ul>
-                    <li>Shopify</li>
-                    <li>Google Sheets</li>
-                    <li>Instagram Insights</li>
-                    <li>Digital Content</li>
-                </ul>
-            </article>
         </section>
 
-        <section id="contact">
-            <h2>Contact</h2>
+        <!-- CONTACT -->
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
+
             <address>
-                <p><a href="mailto:wallerd6@msu.edu">wallerd6@msu.edu</a></p>
+                <p>
+                    <a href="mailto:wallerd6@msu.edu">
+                        wallerd6@msu.edu
+                    </a>
+                </p>
             </address>
         </section>
+
     </main>
 
     <footer>
@@ -78,7 +522,7 @@
     </footer>
 
     <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
-
     <script src="script.js"></script>
+
 </body>
 </html>
