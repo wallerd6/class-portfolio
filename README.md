@@ -15,7 +15,7 @@ The goal of this project was to create a professional, responsive website that p
 - HTML5
 - CSS3
 - JavaScript
-- Bootstrap
+- Bootstrap (Borealis Tunnelling FAQ project)
 - Git and GitHub
 - Netlify
 - ScrollReveal.js
