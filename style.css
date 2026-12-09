@@ -487,10 +487,15 @@ h2::after {
 }
 
 #contact address a {
-    display: inline-block;
+    display: block;
+    width: fit-content;
     max-width: 100%;
     border-bottom: 1px solid var(--accent);
     overflow-wrap: anywhere;
+}
+
+#contact address a + a {
+    margin-top: 12px;
 }
 
 #contact address a:hover {
@@ -750,8 +755,4 @@ a:focus-visible {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
     }
-}
-.linkedin-link {
-    display: inline-block;
-    margin-top: 12px;
 }
